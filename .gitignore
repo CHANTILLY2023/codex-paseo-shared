@@ -1,0 +1,9 @@
+node_modules/
+.env*
+*.log
+*.bak*
+.DS_Store
+*.sock
+*.local.*
+config.json
+*.plist
